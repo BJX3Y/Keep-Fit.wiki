@@ -1,1 +1,3 @@
-Welcome to the Keep-Fit wiki!
+# Diet
+
+# Fitness Regime
